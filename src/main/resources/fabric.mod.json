@@ -3,6 +3,7 @@
   "id": "base-finder",
   "version": "${version}",
   "name": "Base Finder",
+  "authors": ["DevbVinn"],
   "environment": "client",
   "entrypoints": { "meteor": ["com.example.basefinder.BaseFinderAddon"] },
   "depends": { "java": ">=21", "minecraft": ["${mc_version}"], "meteor-client": "*" }
